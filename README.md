@@ -4,6 +4,25 @@ Dashboard interattiva MCP App per [Antigravity](https://antigravity.google) dedi
 
 [English version below](#english-overview)
 
+## Anteprima (dati demo fittizi)
+
+Tutte le schermate sotto usano il profilo dimostrativo incluso in `examples/demo/` (`UID 000000000`).
+
+### 1. Oggi: domini aperti, boss e raccolta open world
+![Scheda Oggi con domini del giorno e boss](docs/screenshots/01-today.png)
+
+### 2. Materiali e Coda priorità con sintesi 3:1
+![Scheda Materiali con coda priorità e sintesi alchemica 3:1](docs/screenshots/02-materials.png)
+
+### 3. Personaggi, team e stato build
+![Scheda Personaggi e Team](docs/screenshots/03-characters.png)
+
+### 4. Desideri, storico Paimon.moe e simulatore pull
+![Scheda Desideri con grafico fortuna 5 stelle e probabilità banner](docs/screenshots/04-wishes.png)
+
+### 5. Artefatti, Strongbox e achievement
+![Scheda Artefatti con radar upgrade in borsa e Strongbox](docs/screenshots/05-artifacts.png)
+
 ## Cosa include
 
 - **Dashboard interattiva (`open_dashboard`)** con 5 schede: Oggi, Materiali 3:1, Personaggi e Team, Desideri e Pity, Artefatti e Strongbox.

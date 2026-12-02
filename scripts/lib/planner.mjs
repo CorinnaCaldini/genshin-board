@@ -584,7 +584,19 @@ function computeAchievements() {
 }
 
 export function computeDashboardState(options = {}) {
-  const { good, catalog, plan, wishes, enka, latestScanName, scanDate, sectionDates } = loadAllData();
+  const loaded = options.overrideData
+    ? {
+        good: options.overrideData.good,
+        catalog: options.overrideData.catalog || readJsonSafe(CATALOG_FILE, { costs: {}, bookDomains: {}, weaponDomains: {}, gems: {}, characters: {}, weapons: {} }),
+        plan: options.overrideData.plan,
+        wishes: options.overrideData.wishes || null,
+        enka: options.overrideData.enka || null,
+        latestScanName: options.overrideData.latestScanName || "good.demo.json",
+        scanDate: options.overrideData.scanDate || "Demo",
+        sectionDates: options.overrideData.sectionDates || {}
+      }
+    : loadAllData();
+  const { good, catalog, plan, wishes, enka, latestScanName, scanDate, sectionDates } = loaded;
   const now = new Date();
   const dayOfWeek = typeof options.dayOfWeek === "number" ? options.dayOfWeek : now.getDay();
   const includeArtifactMora =
@@ -1121,6 +1133,6 @@ export function computeDashboardState(options = {}) {
     teams: plan.teams || [],
     wishes: computeWishSection(wishes, plan),
     artifacts: computeArtifactRadar(good, catalog, plan),
-    achievements: computeAchievements()
+    achievements: options.overrideData?.achievements || computeAchievements()
   };
 }
