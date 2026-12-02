@@ -1,0 +1,195 @@
+{
+  "format": "GOOD",
+  "version": 2,
+  "source": "GenshinBoard-Demo",
+  "isDemo": true,
+  "characters": [
+    {
+      "key": "RaidenShogun",
+      "level": 80,
+      "constellation": 0,
+      "ascension": 5,
+      "talent": { "auto": 6, "skill": 8, "burst": 8 }
+    },
+    {
+      "key": "KaedeharaKazuha",
+      "level": 80,
+      "constellation": 0,
+      "ascension": 5,
+      "talent": { "auto": 1, "skill": 7, "burst": 8 }
+    },
+    {
+      "key": "Alhaitham",
+      "level": 70,
+      "constellation": 0,
+      "ascension": 4,
+      "talent": { "auto": 6, "skill": 6, "burst": 6 }
+    },
+    {
+      "key": "Bennett",
+      "level": 80,
+      "constellation": 5,
+      "ascension": 5,
+      "talent": { "auto": 1, "skill": 6, "burst": 9 }
+    },
+    {
+      "key": "Xingqiu",
+      "level": 80,
+      "constellation": 6,
+      "ascension": 5,
+      "talent": { "auto": 1, "skill": 8, "burst": 9 }
+    },
+    {
+      "key": "Fischl",
+      "level": 70,
+      "constellation": 4,
+      "ascension": 4,
+      "talent": { "auto": 1, "skill": 8, "burst": 6 }
+    }
+  ],
+  "weapons": [
+    { "key": "TheCatch", "level": 90, "ascension": 6, "refinement": 5, "location": "RaidenShogun", "lock": true },
+    { "key": "IronSting", "level": 80, "ascension": 5, "refinement": 3, "location": "KaedeharaKazuha", "lock": true },
+    { "key": "HarbingerOfDawn", "level": 80, "ascension": 5, "refinement": 5, "location": "Alhaitham", "lock": true },
+    { "key": "SapwoodBlade", "level": 80, "ascension": 5, "refinement": 1, "location": "Bennett", "lock": true },
+    { "key": "SacrificialSword", "level": 80, "ascension": 5, "refinement": 4, "location": "Xingqiu", "lock": true },
+    { "key": "TheStringless", "level": 70, "ascension": 4, "refinement": 3, "location": "Fischl", "lock": true }
+  ],
+  "artifacts": [
+    {
+      "setKey": "EmblemOfSeveredFate", "slotKey": "flower", "level": 20, "rarity": 5,
+      "mainStatKey": "hp", "location": "RaidenShogun", "lock": true,
+      "substats": [
+        { "key": "critRate_", "value": 9.3 },
+        { "key": "critDMG_", "value": 18.7 },
+        { "key": "enerRech_", "value": 11.0 },
+        { "key": "atk_", "value": 5.3 }
+      ]
+    },
+    {
+      "setKey": "EmblemOfSeveredFate", "slotKey": "plume", "level": 20, "rarity": 5,
+      "mainStatKey": "atk", "location": "RaidenShogun", "lock": true,
+      "substats": [
+        { "key": "critRate_", "value": 3.5 },
+        { "key": "def_", "value": 13.1 },
+        { "key": "hp", "value": 508 },
+        { "key": "enerRech_", "value": 5.8 }
+      ]
+    },
+    {
+      "setKey": "EmblemOfSeveredFate", "slotKey": "sands", "level": 20, "rarity": 5,
+      "mainStatKey": "enerRech_", "location": "RaidenShogun", "lock": true,
+      "substats": [
+        { "key": "critRate_", "value": 6.6 },
+        { "key": "critDMG_", "value": 14.0 },
+        { "key": "atk_", "value": 9.9 },
+        { "key": "def", "value": 21 }
+      ]
+    },
+    {
+      "setKey": "EmblemOfSeveredFate", "slotKey": "goblet", "level": 16, "rarity": 5,
+      "mainStatKey": "electro_dmg_", "location": "RaidenShogun", "lock": true,
+      "substats": [
+        { "key": "critRate_", "value": 6.2 },
+        { "key": "atk_", "value": 8.7 },
+        { "key": "enerRech_", "value": 6.5 },
+        { "key": "hp", "value": 299 }
+      ]
+    },
+    {
+      "setKey": "EmblemOfSeveredFate", "slotKey": "circlet", "level": 20, "rarity": 5,
+      "mainStatKey": "critRate_", "location": "RaidenShogun", "lock": true,
+      "substats": [
+        { "key": "critDMG_", "value": 15.5 },
+        { "key": "enerRech_", "value": 10.4 },
+        { "key": "atk", "value": 33 },
+        { "key": "def", "value": 19 }
+      ]
+    },
+    {
+      "setKey": "EmblemOfSeveredFate", "slotKey": "plume", "level": 20, "rarity": 5,
+      "mainStatKey": "atk", "location": "", "lock": true,
+      "substats": [
+        { "key": "critRate_", "value": 10.5 },
+        { "key": "critDMG_", "value": 19.4 },
+        { "key": "enerRech_", "value": 11.7 },
+        { "key": "atk_", "value": 4.7 }
+      ]
+    },
+    {
+      "setKey": "GildedDreams", "slotKey": "flower", "level": 0, "rarity": 5,
+      "mainStatKey": "hp", "location": "", "lock": false,
+      "substats": [
+        { "key": "def", "value": 19 },
+        { "key": "hp_", "value": 4.7 },
+        { "key": "def_", "value": 5.8 }
+      ]
+    },
+    {
+      "setKey": "GildedDreams", "slotKey": "plume", "level": 0, "rarity": 5,
+      "mainStatKey": "atk", "location": "", "lock": false,
+      "substats": [
+        { "key": "def", "value": 21 },
+        { "key": "hp", "value": 239 },
+        { "key": "def_", "value": 6.6 }
+      ]
+    },
+    {
+      "setKey": "DeepwoodMemories", "slotKey": "sands", "level": 0, "rarity": 5,
+      "mainStatKey": "def_", "location": "", "lock": false,
+      "substats": [
+        { "key": "hp", "value": 269 },
+        { "key": "atk", "value": 18 },
+        { "key": "hp_", "value": 4.1 }
+      ]
+    }
+  ],
+  "materials": {
+    "Mora": 1250000,
+    "HerosWit": 145,
+    "AdventurersExperience": 90,
+    "WanderersAdvice": 40,
+    "TeachingsOfLight": 14,
+    "GuideToLight": 12,
+    "PhilosophiesOfLight": 5,
+    "MoltenMoment": 4,
+    "StormBeads": 14,
+    "AmakumoFruit": 42,
+    "OldHandguard": 38,
+    "KageuchiHandguard": 22,
+    "FamedHandguard": 9,
+    "VajradaAmethystSliver": 9,
+    "VajradaAmethystFragment": 12,
+    "VajradaAmethystChunk": 6,
+    "VajradaAmethystGemstone": 3,
+    "TeachingsOfIngenuity": 18,
+    "GuideToIngenuity": 15,
+    "PhilosophiesOfIngenuity": 4,
+    "PseudoStamens": 18,
+    "SandGreasePupa": 35,
+    "FadedRedSatin": 40,
+    "TrimmedRedSilk": 19,
+    "RichRedBrocade": 6,
+    "MirrorOfMushin": 3,
+    "NagadusEmeraldSliver": 8,
+    "NagadusEmeraldFragment": 10,
+    "NagadusEmeraldChunk": 5,
+    "NagadusEmeraldGemstone": 1,
+    "TeachingsOfBallad": 9,
+    "GuideToBallad": 11,
+    "PhilosophiesOfBallad": 2,
+    "SpiritLocketOfBoreas": 4,
+    "LightningPrism": 12,
+    "SmallLampGrass": 30,
+    "FirmArrowhead": 45,
+    "SharpArrowhead": 20,
+    "WeatheredArrowhead": 8,
+    "TileOfDecarabiansTower": 6,
+    "DebrisOfDecarabiansCity": 8,
+    "FragmentOfDecarabiansEpic": 3,
+    "ScatteredPieceOfDecarabiansDream": 1,
+    "HeavyHorn": 20,
+    "BlackBronzeHorn": 10,
+    "BlackCrystalHorn": 4
+  }
+}

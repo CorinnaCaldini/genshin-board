@@ -1,0 +1,21 @@
+{
+  "name": "genshin-dashboard",
+  "displayName": "Genshin Dashboard",
+  "description": "Dashboard interattiva stile Paimon.moe per Genshin Impact: materiali ordinati per priorità con sintesi 3:1, domini del giorno, storico desideri e sync Kamera/Enka.",
+  "version": "1.0.0",
+  "author": {
+    "name": "CorinnaCaldini",
+    "url": "https://github.com/CorinnaCaldini"
+  },
+  "homepage": "https://github.com/CorinnaCaldini/genshin-board",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/CorinnaCaldini/genshin-board"
+  },
+  "logo": "assets/logo.svg",
+  "suggestedPrompts": [
+    "Apri la Genshin Dashboard sui domini di oggi",
+    "Esegui un audit dei miei artefatti e suggerisci cosa mettere nello Strongbox",
+    "Simula le probabilità dei miei pull sui prossimi banner"
+  ]
+}

@@ -1,0 +1,108 @@
+{
+  "version": 1,
+  "updatedAt": "2026-01-01",
+  "meta": {
+    "isDemo": true,
+    "label": "Profilo Demo Fittizio"
+  },
+  "settings": {
+    "uid": "000000000",
+    "server": "Europe",
+    "kameraExportDir": "data",
+    "includeArtifactMora": false,
+    "resinPerDay": 180
+  },
+  "resources": {
+    "primogems": 14400,
+    "intertwinedFates": 12,
+    "acquaintFates": 5,
+    "characterPity": 24,
+    "characterGuaranteed": false,
+    "weaponPity": 0,
+    "standardPity": 38
+  },
+  "queue": [
+    {
+      "key": "RaidenShogun",
+      "priority": 1,
+      "enabled": true,
+      "status": "active",
+      "targetLevel": 90,
+      "targetAscension": 6,
+      "targetTalents": { "auto": 6, "skill": 9, "burst": 10 },
+      "targetWeapon": null,
+      "notes": "Esempio demo: portare la Burst Q al 10 e completare ascensione finale."
+    },
+    {
+      "key": "Alhaitham",
+      "priority": 2,
+      "enabled": true,
+      "status": "active",
+      "targetLevel": 90,
+      "targetAscension": 6,
+      "targetTalents": { "auto": 8, "skill": 9, "burst": 8 },
+      "targetWeapon": null,
+      "notes": "Esempio demo: Main DPS Dendro per team Hyperbloom / Spread."
+    },
+    {
+      "key": "Fischl",
+      "priority": 3,
+      "enabled": true,
+      "status": "active",
+      "targetLevel": 80,
+      "targetAscension": 6,
+      "targetTalents": { "auto": 1, "skill": 9, "burst": 6 },
+      "targetWeapon": {
+        "key": "TheStringless",
+        "targetLevel": 90,
+        "targetAscension": 6
+      },
+      "notes": "Esempio demo: Sub-DPS Electro off-field con The Stringless."
+    }
+  ],
+  "quickFixes": [
+    {
+      "key": "RaidenShogun",
+      "note": "Esempio demo: piuma Emblem migliore già pronta in borsa (vedi scheda Artefatti)."
+    }
+  ],
+  "strongboxTargets": [
+    {
+      "setKey": "EmblemOfSeveredFate",
+      "forChar": "Raiden Shogun / Xingqiu",
+      "goal": "Cercare calice Electro/ATK% o corona Crit con ER%"
+    },
+    {
+      "setKey": "ViridescentVenerer",
+      "forChar": "Kazuha",
+      "goal": "Pezzi full EM (Sabbia/Calice/Corona)"
+    }
+  ],
+  "teams": [
+    {
+      "name": "Team Demo 1: Raiden National",
+      "members": ["RaidenShogun", "Xingqiu", "Bennett", "KaedeharaKazuha"],
+      "notes": "Rotazione comoda e alto danno ad area."
+    },
+    {
+      "name": "Team Demo 2: Alhaitham Quickbloom",
+      "members": ["Alhaitham", "Xingqiu", "Fischl", "KaedeharaKazuha"],
+      "notes": "Team Dendro + Electro di esempio."
+    }
+  ],
+  "wishlist": [
+    {
+      "key": "Tsaritsa",
+      "name": "Esempio Obiettivo Banner (5★)",
+      "status": "planned",
+      "expectedPatch": "Banner Futuro",
+      "note": "Voce dimostrativa della wishlist pull."
+    }
+  ],
+  "overrides": {
+    "sinceScan": "Demo",
+    "characters": {},
+    "materials": {},
+    "notes": []
+  }
+}

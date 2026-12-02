@@ -1,0 +1,35 @@
+{
+  "isDemo": true,
+  "importedAt": "2026-01-01T12:00:00.000Z",
+  "source": "GenshinBoard-Demo",
+  "banners": {
+    "character": {
+      "total": 248,
+      "pity5": 24,
+      "pity4": 5,
+      "guaranteed": false,
+      "pulls": [
+        { "id": "demo-1", "name": "Raiden Shogun", "rarity": 5, "pity": 76, "time": "2025-09-12 18:10:00", "status5050": "won" },
+        { "id": "demo-2", "name": "Jean", "rarity": 5, "pity": 78, "time": "2025-10-28 20:05:00", "status5050": "lost" },
+        { "id": "demo-3", "name": "Kaedehara Kazuha", "rarity": 5, "pity": 42, "time": "2025-11-14 21:30:00", "status5050": "guaranteed" },
+        { "id": "demo-4", "name": "Alhaitham", "rarity": 5, "pity": 28, "time": "2025-12-20 19:45:00", "status5050": "won" }
+      ]
+    },
+    "weapon": {
+      "total": 0,
+      "pity5": 0,
+      "pity4": 0,
+      "guaranteed": false,
+      "pulls": []
+    },
+    "standard": {
+      "total": 115,
+      "pity5": 38,
+      "pity4": 3,
+      "guaranteed": false,
+      "pulls": [
+        { "id": "demo-s1", "name": "Mona", "rarity": 5, "pity": 77, "time": "2025-08-05 16:00:00", "status5050": null }
+      ]
+    }
+  }
+}

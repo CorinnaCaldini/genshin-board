@@ -1,0 +1,36 @@
+# ============================================================
+# Dati personali account Genshin Impact (MAI pubblicare)
+# ============================================================
+data/*
+!data/README.md
+!data/catalog.json
+
+profile/*
+!profile/.gitkeep
+
+cache/guides/*
+!cache/guides/README.md
+
+# Regole e configurazioni locali personali
+.agents/rules/local.md
+.env
+.env.*
+local.config.json
+
+# ============================================================
+# Dipendenze, asset di gioco scaricati e output compilati
+# ============================================================
+node_modules/
+mcp/node_modules/
+mcp/assets/icons/
+mcp/dist/
+
+# ============================================================
+# File temporanei e di sistema
+# ============================================================
+.DS_Store
+Thumbs.db
+desktop.ini
+*.log
+*.tmp
+*.bak

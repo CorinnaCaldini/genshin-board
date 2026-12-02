@@ -1,0 +1,29 @@
+{
+  "name": "genshin-board",
+  "version": "1.0.0",
+  "description": "Interactive Genshin Impact farming, artifact audit, wish tracker, and account planner MCP App dashboard for Antigravity.",
+  "private": false,
+  "type": "module",
+  "license": "GPL-3.0-only",
+  "author": "CorinnaCaldini <https://github.com/CorinnaCaldini>",
+  "homepage": "https://github.com/CorinnaCaldini/genshin-board#readme",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/CorinnaCaldini/genshin-board.git"
+  },
+  "bugs": {
+    "url": "https://github.com/CorinnaCaldini/genshin-board/issues"
+  },
+  "scripts": {
+    "setup": "node scripts/setup.mjs",
+    "icons": "node scripts/fetch_icons.mjs",
+    "build": "node mcp/build.mjs",
+    "demo:load": "node scripts/demo.mjs load",
+    "demo:clear": "node scripts/demo.mjs clear",
+    "privacy:check": "node scripts/check_privacy.mjs",
+    "release": "node scripts/release.mjs"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}

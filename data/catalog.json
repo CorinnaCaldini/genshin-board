@@ -1,0 +1,368 @@
+{
+  "version": 1,
+  "updatedAt": "2026-11-27",
+  "costs": {
+    "charAscension": [
+      { "asc": 1, "levelCap": 20, "mora": 20000, "gem": [1, 0, 0, 0], "boss": 0, "specialty": 3, "common": [3, 0, 0] },
+      { "asc": 2, "levelCap": 40, "mora": 40000, "gem": [0, 3, 0, 0], "boss": 2, "specialty": 10, "common": [15, 0, 0] },
+      { "asc": 3, "levelCap": 50, "mora": 60000, "gem": [0, 6, 0, 0], "boss": 4, "specialty": 20, "common": [0, 12, 0] },
+      { "asc": 4, "levelCap": 60, "mora": 80000, "gem": [0, 0, 3, 0], "boss": 8, "specialty": 30, "common": [0, 18, 0] },
+      { "asc": 5, "levelCap": 70, "mora": 100000, "gem": [0, 0, 6, 0], "boss": 12, "specialty": 45, "common": [0, 0, 12] },
+      { "asc": 6, "levelCap": 80, "mora": 120000, "gem": [0, 0, 0, 6], "boss": 20, "specialty": 60, "common": [0, 0, 24] }
+    ],
+    "charLevelExpByMilestone": {
+      "1": 0,
+      "20": 120175,
+      "40": 698500,
+      "50": 1277600,
+      "60": 2131725,
+      "70": 3327650,
+      "80": 4939525,
+      "90": 8362650
+    },
+    "talentLevelUp": [
+      { "from": 1, "to": 2, "mora": 12500, "books": [3, 0, 0], "common": [6, 0, 0], "weekly": 0, "crown": 0 },
+      { "from": 2, "to": 3, "mora": 17500, "books": [0, 2, 0], "common": [0, 3, 0], "weekly": 0, "crown": 0 },
+      { "from": 3, "to": 4, "mora": 25000, "books": [0, 4, 0], "common": [0, 4, 0], "weekly": 0, "crown": 0 },
+      { "from": 4, "to": 5, "mora": 30000, "books": [0, 6, 0], "common": [0, 6, 0], "weekly": 0, "crown": 0 },
+      { "from": 5, "to": 6, "mora": 37500, "books": [0, 9, 0], "common": [0, 9, 0], "weekly": 0, "crown": 0 },
+      { "from": 6, "to": 7, "mora": 120000, "books": [0, 0, 4], "common": [0, 0, 4], "weekly": 1, "crown": 0 },
+      { "from": 7, "to": 8, "mora": 260000, "books": [0, 0, 6], "common": [0, 0, 6], "weekly": 1, "crown": 0 },
+      { "from": 8, "to": 9, "mora": 450000, "books": [0, 0, 12], "common": [0, 0, 9], "weekly": 2, "crown": 0 },
+      { "from": 9, "to": 10, "mora": 700000, "books": [0, 0, 16], "common": [0, 0, 12], "weekly": 2, "crown": 1 }
+    ],
+    "weaponAscension4": [
+      { "asc": 1, "levelCap": 20, "mora": 5000, "domain": [3, 0, 0, 0], "elite": [3, 0, 0], "common": [2, 0, 0] },
+      { "asc": 2, "levelCap": 40, "mora": 15000, "domain": [0, 3, 0, 0], "elite": [12, 0, 0], "common": [8, 0, 0] },
+      { "asc": 3, "levelCap": 50, "mora": 20000, "domain": [0, 6, 0, 0], "elite": [0, 6, 0], "common": [0, 6, 0] },
+      { "asc": 4, "levelCap": 60, "mora": 30000, "domain": [0, 0, 3, 0], "elite": [0, 12, 0], "common": [0, 9, 0] },
+      { "asc": 5, "levelCap": 70, "mora": 35000, "domain": [0, 0, 6, 0], "elite": [0, 0, 9], "common": [0, 0, 6] },
+      { "asc": 6, "levelCap": 80, "mora": 45000, "domain": [0, 0, 0, 4], "elite": [0, 0, 18], "common": [0, 0, 12] }
+    ],
+    "weaponAscension5": [
+      { "asc": 1, "levelCap": 20, "mora": 10000, "domain": [5, 0, 0, 0], "elite": [5, 0, 0], "common": [3, 0, 0] },
+      { "asc": 2, "levelCap": 40, "mora": 20000, "domain": [0, 5, 0, 0], "elite": [18, 0, 0], "common": [12, 0, 0] },
+      { "asc": 3, "levelCap": 50, "mora": 30000, "domain": [0, 9, 0, 0], "elite": [0, 9, 0], "common": [0, 9, 0] },
+      { "asc": 4, "levelCap": 60, "mora": 45000, "domain": [0, 0, 5, 0], "elite": [0, 18, 0], "common": [0, 14, 0] },
+      { "asc": 5, "levelCap": 70, "mora": 55000, "domain": [0, 0, 9, 0], "elite": [0, 0, 14], "common": [0, 0, 9] },
+      { "asc": 6, "levelCap": 80, "mora": 65000, "domain": [0, 0, 0, 6], "elite": [0, 0, 27], "common": [0, 0, 18] }
+    ],
+    "weaponExpByMilestone4": { "1": 0, "20": 81500, "40": 484400, "50": 891350, "60": 1495750, "70": 2345450, "80": 3500150, "90": 6044650 },
+    "weaponExpByMilestone5": { "1": 0, "20": 122225, "40": 726550, "50": 1336975, "60": 2243575, "70": 3518125, "80": 5250175, "90": 9066975 },
+    "artifact5CumulativeMora": [
+      0, 3000, 6725, 11150, 16300, 22200, 28875, 36375, 44725, 53950,
+      64075, 75125, 87125, 100100, 115250, 132650, 152400, 174600, 199350, 226750, 270475
+    ],
+    "resinRates": {
+      "moraPer20Resin": 60000,
+      "expPer20Resin": 122500,
+      "bossDropsPer40Resin": 2.55,
+      "talentGreenEqPer20Resin": 9.3,
+      "weaponGreenEqPer20Resin": 9.5,
+      "weeklyResinDiscounted": 30
+    }
+  },
+  "bookDomains": {
+    "Freedom": { "domain": "Forsaken Rift", "region": "Mondstadt", "days": [1, 4, 0], "keys": ["TeachingsOfFreedom", "GuideToFreedom", "PhilosophiesOfFreedom"] },
+    "Resistance": { "domain": "Forsaken Rift", "region": "Mondstadt", "days": [2, 5, 0], "keys": ["TeachingsOfResistance", "GuideToResistance", "PhilosophiesOfResistance"] },
+    "Ballad": { "domain": "Forsaken Rift", "region": "Mondstadt", "days": [3, 6, 0], "keys": ["TeachingsOfBallad", "GuideToBallad", "PhilosophiesOfBallad"] },
+    "Prosperity": { "domain": "Taishan Mansion", "region": "Liyue", "days": [1, 4, 0], "keys": ["TeachingsOfProsperity", "GuideToProsperity", "PhilosophiesOfProsperity"] },
+    "Diligence": { "domain": "Taishan Mansion", "region": "Liyue", "days": [2, 5, 0], "keys": ["TeachingsOfDiligence", "GuideToDiligence", "PhilosophiesOfDiligence"] },
+    "Gold": { "domain": "Taishan Mansion", "region": "Liyue", "days": [3, 6, 0], "keys": ["TeachingsOfGold", "GuideToGold", "PhilosophiesOfGold"] },
+    "Transience": { "domain": "Violet Court", "region": "Inazuma", "days": [1, 4, 0], "keys": ["TeachingsOfTransience", "GuideToTransience", "PhilosophiesOfTransience"] },
+    "Elegance": { "domain": "Violet Court", "region": "Inazuma", "days": [2, 5, 0], "keys": ["TeachingsOfElegance", "GuideToElegance", "PhilosophiesOfElegance"] },
+    "Light": { "domain": "Violet Court", "region": "Inazuma", "days": [3, 6, 0], "keys": ["TeachingsOfLight", "GuideToLight", "PhilosophiesOfLight"] },
+    "Admonition": { "domain": "Steeple of Ignorance", "region": "Sumeru", "days": [1, 4, 0], "keys": ["TeachingsOfAdmonition", "GuideToAdmonition", "PhilosophiesOfAdmonition"] },
+    "Ingenuity": { "domain": "Steeple of Ignorance", "region": "Sumeru", "days": [2, 5, 0], "keys": ["TeachingsOfIngenuity", "GuideToIngenuity", "PhilosophiesOfIngenuity"] },
+    "Praxis": { "domain": "Steeple of Ignorance", "region": "Sumeru", "days": [3, 6, 0], "keys": ["TeachingsOfPraxis", "GuideToPraxis", "PhilosophiesOfPraxis"] },
+    "Moonlight": { "domain": "Lightless Capital", "region": "Nod-Krai", "days": [1, 4, 0], "keys": ["TeachingsOfMoonlight", "GuideToMoonlight", "PhilosophiesOfMoonlight"] },
+    "Elysium": { "domain": "Lightless Capital", "region": "Nod-Krai", "days": [2, 5, 0], "keys": ["TeachingsOfElysium", "GuideToElysium", "PhilosophiesOfElysium"] },
+    "Vagrancy": { "domain": "Lightless Capital", "region": "Nod-Krai", "days": [3, 6, 0], "keys": ["TeachingsOfVagrancy", "GuideToVagrancy", "PhilosophiesOfVagrancy"] },
+    "Charity": { "domain": "Relics of the Fallen Grace", "region": "Snezhnaya", "days": [1, 4, 0], "keys": ["TeachingsOfCharity", "GuideToCharity", "PhilosophiesOfCharity"] },
+    "Fortitude": { "domain": "Relics of the Fallen Grace", "region": "Snezhnaya", "days": [2, 5, 0], "keys": ["TeachingsOfFortitude", "GuideToFortitude", "PhilosophiesOfFortitude"] }
+  },
+  "weaponDomains": {
+    "Decarabian": { "domain": "Cecilia Garden", "region": "Mondstadt", "days": [1, 4, 0], "keys": ["TileOfDecarabiansTower", "DebrisOfDecarabiansCity", "FragmentOfDecarabiansEpic", "ScatteredPieceOfDecarabiansDream"] },
+    "BorealWolf": { "domain": "Cecilia Garden", "region": "Mondstadt", "days": [2, 5, 0], "keys": ["BorealWolfsMilkTooth", "BorealWolfsCrackedTooth", "BorealWolfsBrokenFang", "BorealWolfsNostalgia"] },
+    "DandelionGladiator": { "domain": "Cecilia Garden", "region": "Mondstadt", "days": [3, 6, 0], "keys": ["FettersOfTheDandelionGladiator", "ChainsOfTheDandelionGladiator", "ShacklesOfTheDandelionGladiator", "DreamOfTheDandelionGladiator"] },
+    "Guyun": { "domain": "Hidden Palace of Lianshan Formula", "region": "Liyue", "days": [1, 4, 0], "keys": ["LuminousSandsFromGuyun", "LustrousStoneFromGuyun", "RelicFromGuyun", "DivineBodyFromGuyun"] },
+    "MistVeiled": { "domain": "Hidden Palace of Lianshan Formula", "region": "Liyue", "days": [2, 5, 0], "keys": ["MistVeiledLeadElixir", "MistVeiledMercuryElixir", "MistVeiledGoldElixir", "MistVeiledPrimoElixir"] },
+    "Aerosiderite": { "domain": "Hidden Palace of Lianshan Formula", "region": "Liyue", "days": [3, 6, 0], "keys": ["GrainOfAerosiderite", "PieceOfAerosiderite", "BitOfAerosiderite", "ChunkOfAerosiderite"] }
+  },
+  "gems": {
+    "Pyro": ["AgnidusAgateSliver", "AgnidusAgateFragment", "AgnidusAgateChunk", "AgnidusAgateGemstone"],
+    "Hydro": ["VarunadaLazuriteSliver", "VarunadaLazuriteFragment", "VarunadaLazuriteChunk", "VarunadaLazuriteGemstone"],
+    "Electro": ["VajradaAmethystSliver", "VajradaAmethystFragment", "VajradaAmethystChunk", "VajradaAmethystGemstone"],
+    "Cryo": ["ShivadaJadeSliver", "ShivadaJadeFragment", "ShivadaJadeChunk", "ShivadaJadeGemstone"],
+    "Anemo": ["VayudaTurquoiseSliver", "VayudaTurquoiseFragment", "VayudaTurquoiseChunk", "VayudaTurquoiseGemstone"],
+    "Geo": ["PrithivaTopazSliver", "PrithivaTopazFragment", "PrithivaTopazChunk", "PrithivaTopazGemstone"],
+    "Dendro": ["NagadusEmeraldSliver", "NagadusEmeraldFragment", "NagadusEmeraldChunk", "NagadusEmeraldGemstone"]
+  },
+  "characters": {
+    "Baizhu": {
+      "name": "Baizhu", "rarity": 5, "element": "Dendro", "weaponType": "Catalyst",
+      "role": "Healer / Support Dendro", "talentPriority": "Q > E (fermare a 1/6/6)",
+      "gem": "Dendro", "boss": "EvergloomRing", "bossName": "Iniquitous Baptist (Sumeru)",
+      "specialty": "Violetgrass", "specialtyLocation": "Liyue (pareti rocciose)",
+      "common": ["FungalSpores", "LuminescentPollen", "CrystallineCystDust"],
+      "book": "Gold", "weekly": "WorldspanFern", "weeklyBoss": "Guardian of Apep's Oasis",
+      "build": {
+        "sets": ["DeepwoodMemories", "OceanHuedClam"],
+        "sands": ["enerRech_", "hp_"], "goblet": ["hp_"], "circlet": ["hp_", "heal_"],
+        "substats": ["enerRech_", "hp_", "hp"], "erTarget": 180
+      }
+    },
+    "Zibai": {
+      "name": "Zibai", "rarity": 5, "element": "Geo", "weaponType": "Sword",
+      "role": "Main DPS Lunar-Crystallize", "talentPriority": "E >>> Q (lascia NA a 1!)",
+      "gem": "Geo", "boss": "RemnantOfTheDreadwing", "bossName": "Lord of the Hidden Depths (Nod-Krai)",
+      "specialty": "GlazeLily", "specialtyLocation": "Liyue Harbor e Qingce Village",
+      "common": ["TatteredWarrant", "ImmaculateWarrant", "FrostEtchedWarrant"],
+      "book": "Gold", "weekly": "AscendedSampleQueen", "weeklyBoss": "The Game Before the Gate (Mondstadt)",
+      "build": {
+        "sets": ["NightOfTheSkysUnveiling", "HuskOfOpulentDreams"],
+        "sands": ["def_"], "goblet": ["def_", "geo_dmg_"], "circlet": ["critRate_", "critDMG_"],
+        "substats": ["critRate_", "critDMG_", "def_", "eleMas"], "erTarget": 110
+      }
+    },
+    "Fischl": {
+      "name": "Fischl", "rarity": 4, "element": "Electro", "weaponType": "Bow",
+      "role": "Sub-DPS Off-field Electro (C6)", "talentPriority": "E >>> Q (NA a 1)",
+      "gem": "Electro", "boss": "LightningPrism", "bossName": "Electro Hypostasis (Mondstadt)",
+      "specialty": "SmallLampGrass", "specialtyLocation": "Whispering Woods e Wolvendom (Mondstadt)",
+      "common": ["FirmArrowhead", "SharpArrowhead", "WeatheredArrowhead"],
+      "book": "Ballad", "weekly": "SpiritLocketOfBoreas", "weeklyBoss": "Wolf of the North",
+      "build": {
+        "sets": ["GoldenTroupe", "ThunderingFury"],
+        "sands": ["atk_", "eleMas"], "goblet": ["electro_dmg_"], "circlet": ["critRate_", "critDMG_"],
+        "substats": ["critRate_", "critDMG_", "atk_", "eleMas"], "erTarget": 120
+      }
+    },
+    "Illuga": {
+      "name": "Illuga", "rarity": 4, "element": "Geo", "weaponType": "Bow",
+      "role": "Support Moonsign Geo per Zibai", "talentPriority": "Q > E (NA a 1)",
+      "gem": "Geo", "boss": "CyclicMilitaryKuuvahkiCore", "bossName": "Super-Heavy Landrover (Nod-Krai)",
+      "specialty": "PineAmber", "specialtyLocation": "Nod-Krai (Dreadshade Mire / Favonius Keep)",
+      "common": ["BrokenDriveShaft", "ReinforcedDriveShaft", "PrecisionDriveShaft"],
+      "book": "Elysium", "weekly": "ErodedHorn", "weeklyBoss": "Lord of Eroded Primal Fire",
+      "build": {
+        "sets": ["SilkenMoonsSerenade", "NoblesseOblige", "HuskOfOpulentDreams"],
+        "sands": ["enerRech_", "def_"], "goblet": ["def_", "geo_dmg_"], "circlet": ["critRate_", "def_"],
+        "substats": ["enerRech_", "def_", "critRate_", "critDMG_"], "erTarget": 180
+      }
+    },
+    "Alyosha": {
+      "name": "Alyosha", "rarity": 4, "element": "Electro", "weaponType": "Polearm",
+      "role": "Support Electro (Standby fino a Tsaritsa)", "talentPriority": "Q > E",
+      "gem": "Electro", "boss": "SeveredTailOfTheSkyRoamer", "bossName": "Chimeric Winged Lion (Snezhnaya)",
+      "specialty": "Flockingweed", "specialtyLocation": "Snezhnaya (Fellfrost Peak)",
+      "common": ["ChimericCore", "SymbioticChimericNucleus", "PrimeChimericNexus"],
+      "book": "Fortitude", "weekly": "MaskOfTheVirtuousDoctor", "weeklyBoss": "Binding Field of Universal Nirvana",
+      "build": {
+        "sets": ["NoblesseOblige", "EmblemOfSeveredFate"],
+        "sands": ["enerRech_", "atk_"], "goblet": ["electro_dmg_", "atk_"], "circlet": ["critRate_", "critDMG_"],
+        "substats": ["enerRech_", "critRate_", "critDMG_", "atk_"], "erTarget": 180
+      }
+    },
+    "Odette": {
+      "name": "Odette", "rarity": 5, "element": "Cryo", "weaponType": "Sword",
+      "role": "Main / Quickswap DPS Stellar", "talentPriority": "E > Q > NA",
+      "gem": "Cryo", "boss": "UnscorchedBlossomBranch", "bossName": "Boss Mondo Snezhnaya",
+      "specialty": "FrostfairyFlower", "specialtyLocation": "Snezhnaya",
+      "common": ["EtherealGlimmershard", "EtherealCrystal", "EtherealCrystalscaleStone"],
+      "book": "Charity", "weekly": "MaskOfTheVirtuousDoctor", "weeklyBoss": "Binding Field of Universal Nirvana (Il Dottore)",
+      "build": {
+        "sets": ["HeartOfTheFurnace"],
+        "sands": ["atk_"], "goblet": ["cryo_dmg_", "atk_"], "circlet": ["critRate_", "critDMG_"],
+        "substats": ["critRate_", "critDMG_", "atk_", "enerRech_"], "erTarget": 130
+      }
+    },
+    "Alhaitham": {
+      "name": "Alhaitham", "rarity": 5, "element": "Dendro", "weaponType": "Sword",
+      "role": "Main DPS Spread / Quickbloom", "talentPriority": "E > NA > Q",
+      "gem": "Dendro", "boss": "PseudoStamens", "bossName": "Setekh Wenut (Sumeru)",
+      "specialty": "SandGreasePupa", "specialtyLocation": "Deserto di Sumeru",
+      "common": ["FadedRedSatin", "TrimmedRedSilk", "RichRedBrocade"],
+      "book": "Ingenuity", "weekly": "MirrorOfMushin", "weeklyBoss": "Joururi Workshop (Scaramouche)",
+      "build": {
+        "sets": ["GildedDreams"],
+        "sands": ["eleMas"], "goblet": ["dendro_dmg_"], "circlet": ["critRate_", "critDMG_"],
+        "substats": ["critRate_", "critDMG_", "eleMas", "enerRech_", "atk_"], "erTarget": 130
+      }
+    },
+    "RaidenShogun": {
+      "name": "Raiden Shogun", "rarity": 5, "element": "Electro", "weaponType": "Polearm",
+      "role": "Burst Hypercarry / Batteria (C2)", "talentPriority": "Q >>> E > NA (completata)",
+      "gem": "Electro", "boss": "StormBeads", "bossName": "Thunder Manifestation (Inazuma)",
+      "specialty": "AmakumoFruit", "specialtyLocation": "Seirai Island (Inazuma)",
+      "common": ["OldHandguard", "KageuchiHandguard", "FamedHandguard"],
+      "book": "Light", "weekly": "MoltenMoment", "weeklyBoss": "La Signora (Inazuma)",
+      "build": {
+        "sets": ["EmblemOfSeveredFate"],
+        "sands": ["enerRech_", "atk_"], "goblet": ["electro_dmg_", "atk_"], "circlet": ["critRate_", "critDMG_"],
+        "substats": ["critRate_", "critDMG_", "enerRech_", "atk_"], "erTarget": 230
+      }
+    },
+    "Yoimiya": {
+      "name": "Yoimiya", "rarity": 5, "element": "Pyro", "weaponType": "Bow",
+      "role": "Main DPS Pyro Overvape", "talentPriority": "NA > E > Q (10/10/10)",
+      "gem": "Pyro", "boss": "SmolderingPearl", "bossName": "Pyro Hypostasis (Inazuma)",
+      "specialty": "NakuWeed", "specialtyLocation": "Inazuma",
+      "common": ["DiviningScroll", "SealedScroll", "ForbiddenCurseScroll"],
+      "book": "Transience", "weekly": "DragonLordsCrown", "weeklyBoss": "Azhdaha (Liyue)",
+      "build": {
+        "sets": ["ShimenawasReminiscence", "CrimsonWitchOfFlames"],
+        "sands": ["atk_", "eleMas"], "goblet": ["pyro_dmg_"], "circlet": ["critRate_", "critDMG_"],
+        "substats": ["critRate_", "critDMG_", "atk_", "eleMas"], "erTarget": 100
+      }
+    },
+    "Xingqiu": {
+      "name": "Xingqiu", "rarity": 4, "element": "Hydro", "weaponType": "Sword",
+      "role": "Sub-DPS Applicatore Hydro (C6)", "talentPriority": "Q > E",
+      "gem": "Hydro", "boss": "CleansingHeart", "bossName": "Oceanid (Liyue)",
+      "specialty": "SilkFlower", "specialtyLocation": "Liyue Harbor / Wangshu Inn",
+      "common": ["DamagedMask", "StainedMask", "OminousMask"],
+      "book": "Gold", "weekly": "TailOfBoreas", "weeklyBoss": "Wolf of the North",
+      "build": {
+        "sets": ["EmblemOfSeveredFate"],
+        "sands": ["enerRech_", "atk_"], "goblet": ["hydro_dmg_"], "circlet": ["critRate_", "critDMG_"],
+        "substats": ["enerRech_", "critRate_", "critDMG_", "atk_"], "erTarget": 190
+      }
+    },
+    "Bennett": {
+      "name": "Bennett", "rarity": 4, "element": "Pyro", "weaponType": "Sword",
+      "role": "Buffer ATK / Healer (C6)", "talentPriority": "Q >>> E",
+      "gem": "Pyro", "boss": "EverflameSeed", "bossName": "Pyro Regisvine (Liyue)",
+      "specialty": "WindwheelAster", "specialtyLocation": "Mondstadt",
+      "common": ["TreasureHoarderInsignia", "SilverRavenInsignia", "GoldenRavenInsignia"],
+      "book": "Resistance", "weekly": "DvalinsPlume", "weeklyBoss": "Stormterror (Mondstadt)",
+      "build": {
+        "sets": ["NoblesseOblige"],
+        "sands": ["enerRech_"], "goblet": ["hp_"], "circlet": ["heal_", "hp_"],
+        "substats": ["enerRech_", "hp_", "hp"], "erTarget": 220
+      }
+    },
+    "YaeMiko": {
+      "name": "Yae Miko", "rarity": 5, "element": "Electro", "weaponType": "Catalyst",
+      "role": "Sub-DPS / Quickswap Electro (C1)", "talentPriority": "E > Q",
+      "gem": "Electro", "boss": "DragonheirsFalseFin", "bossName": "Bathysmal Vishap Herd (Enkanomiya)",
+      "specialty": "SeaGanoderma", "specialtyLocation": "Inazuma",
+      "common": ["OldHandguard", "KageuchiHandguard", "FamedHandguard"],
+      "book": "Light", "weekly": "TheMeaningOfAeons", "weeklyBoss": "Raiden Shogun Weekly",
+      "build": {
+        "sets": ["DisenchantmentInDeepShadow", "GoldenTroupe", "GildedDreams"],
+        "sands": ["atk_", "eleMas"], "goblet": ["electro_dmg_"], "circlet": ["critRate_", "critDMG_"],
+        "substats": ["critRate_", "critDMG_", "atk_", "eleMas", "enerRech_"], "erTarget": 130
+      }
+    },
+    "Wanderer": {
+      "name": "Wanderer", "rarity": 5, "element": "Anemo", "weaponType": "Catalyst",
+      "role": "Main DPS Anemo", "talentPriority": "NA > E > Q",
+      "gem": "Anemo", "boss": "PerpetualCaliber", "bossName": "Aeonblight Drake (Sumeru)",
+      "specialty": "RukkhashavaMushrooms", "specialtyLocation": "Sumeru",
+      "common": ["OldHandguard", "KageuchiHandguard", "FamedHandguard"],
+      "book": "Praxis", "weekly": "DakasBell", "weeklyBoss": "Joururi Workshop (Scaramouche)",
+      "build": {
+        "sets": ["DesertPavilionChronicle"],
+        "sands": ["atk_"], "goblet": ["anemo_dmg_"], "circlet": ["critRate_", "critDMG_"],
+        "substats": ["critRate_", "critDMG_", "atk_"], "erTarget": 100
+      }
+    },
+    "KaedeharaKazuha": {
+      "name": "Kaedehara Kazuha", "rarity": 5, "element": "Anemo", "weaponType": "Sword",
+      "role": "Buffer Elementale / Crowd Control", "talentPriority": "E = Q",
+      "gem": "Anemo", "boss": "MarionetteCore", "bossName": "Maguu Kenki (Inazuma)",
+      "specialty": "SeaGanoderma", "specialtyLocation": "Inazuma",
+      "common": ["TreasureHoarderInsignia", "SilverRavenInsignia", "GoldenRavenInsignia"],
+      "book": "Diligence", "weekly": "GildedScale", "weeklyBoss": "Azhdaha (Liyue)",
+      "build": {
+        "sets": ["ViridescentVenerer"],
+        "sands": ["eleMas", "enerRech_"], "goblet": ["eleMas"], "circlet": ["eleMas"],
+        "substats": ["eleMas", "enerRech_"], "erTarget": 160
+      }
+    },
+    "Jean": {
+      "name": "Jean", "rarity": 5, "element": "Anemo", "weaponType": "Sword",
+      "role": "Healer VV / Buffer ATK Speed (C2)", "talentPriority": "Q > E",
+      "gem": "Anemo", "boss": "HurricaneSeed", "bossName": "Anemo Hypostasis (Mondstadt)",
+      "specialty": "DandelionSeed", "specialtyLocation": "Mondstadt",
+      "common": ["DamagedMask", "StainedMask", "OminousMask"],
+      "book": "Resistance", "weekly": "DvalinsPlume", "weeklyBoss": "Stormterror (Mondstadt)",
+      "build": {
+        "sets": ["ViridescentVenerer"],
+        "sands": ["enerRech_", "atk_"], "goblet": ["atk_", "anemo_dmg_"], "circlet": ["heal_", "atk_", "critRate_"],
+        "substats": ["enerRech_", "atk_", "critRate_"], "erTarget": 180
+      }
+    },
+    "Qiqi": {
+      "name": "Qiqi", "rarity": 5, "element": "Cryo", "weaponType": "Sword",
+      "role": "Healer team Odette Electro", "talentPriority": "E = Q",
+      "gem": "Cryo", "boss": "HoarfrostCore", "bossName": "Cryo Regisvine (Mondstadt)",
+      "specialty": "Violetgrass", "specialtyLocation": "Liyue",
+      "common": ["DiviningScroll", "SealedScroll", "ForbiddenCurseScroll"],
+      "book": "Prosperity", "weekly": "TailOfBoreas", "weeklyBoss": "Wolf of the North",
+      "build": {
+        "sets": ["OceanHuedClam", "TenacityOfTheMillelith"],
+        "sands": ["enerRech_", "atk_"], "goblet": ["atk_"], "circlet": ["heal_", "atk_"],
+        "substats": ["enerRech_", "atk_"], "erTarget": 180
+      }
+    },
+    "Mona": {
+      "name": "Mona", "rarity": 5, "element": "Hydro", "weaponType": "Catalyst",
+      "role": "Buffer Omen / Hydro secondario", "talentPriority": "Q >>> E",
+      "gem": "Hydro", "boss": "CleansingHeart", "bossName": "Oceanid (Liyue)",
+      "specialty": "PhilanemoMushroom", "specialtyLocation": "Mondstadt",
+      "common": ["WhopperflowerNectar", "ShimmeringNectar", "EnergyNectar"],
+      "book": "Resistance", "weekly": "RingOfBoreas", "weeklyBoss": "Wolf of the North",
+      "build": {
+        "sets": ["NoblesseOblige", "EmblemOfSeveredFate"],
+        "sands": ["enerRech_"], "goblet": ["hydro_dmg_"], "circlet": ["critRate_", "critDMG_"],
+        "substats": ["enerRech_", "critRate_", "critDMG_"], "erTarget": 220
+      }
+    },
+    "Gorou": {
+      "name": "Gorou", "rarity": 4, "element": "Geo", "weaponType": "Bow",
+      "role": "Buffer DEF Geo per Zibai (C2)", "talentPriority": "E >>> Q (NA a 1)",
+      "gem": "Geo", "boss": "PerpetualHeart", "bossName": "Perpetual Mechanical Array (Inazuma)",
+      "specialty": "SangoPearl", "specialtyLocation": "Watatsumi Island (Inazuma)",
+      "common": ["SpectralHusk", "SpectralHeart", "SpectralNucleus"],
+      "book": "Light", "weekly": "MoltenMoment", "weeklyBoss": "La Signora (Inazuma)",
+      "build": {
+        "sets": ["TheExile", "HuskOfOpulentDreams", "NoblesseOblige"],
+        "sands": ["enerRech_"], "goblet": ["def_"], "circlet": ["critRate_", "def_"],
+        "substats": ["enerRech_", "critRate_", "def_"], "erTarget": 220
+      }
+    },
+    "Tsaritsa": {
+      "name": "Tsaritsa (Pre-farm 7.3)", "rarity": 5, "element": "Cryo", "weaponType": "Unknown",
+      "role": "Main DPS Cryo Stellar (Target 7.3 Phase 1)", "talentPriority": "Da confermare con character-guide",
+      "gem": "Cryo", "boss": "TBD_TsaritsaBoss", "bossName": "Da confermare (7.3)",
+      "specialty": "TBD_TsaritsaSpecialty", "specialtyLocation": "Snezhnaya (da confermare)",
+      "common": ["TBD_Common1", "TBD_Common2", "TBD_Common3"],
+      "book": "Charity", "weekly": "MaskOfTheVirtuousDoctor", "weeklyBoss": "Da confermare (7.3)",
+      "prefarmOnly": true,
+      "build": {
+        "sets": ["HeartOfTheFurnace"],
+        "sands": ["atk_"], "goblet": ["cryo_dmg_"], "circlet": ["critRate_", "critDMG_"],
+        "substats": ["critRate_", "critDMG_", "atk_", "enerRech_"], "erTarget": 130
+      }
+    }
+  },
+  "weapons": {
+    "TheStringless": {
+      "name": "The Stringless", "rarity": 4, "domainKey": "Decarabian",
+      "elite": ["HeavyHorn", "BlackBronzeHorn", "BlackCrystalHorn"],
+      "common": ["FirmArrowhead", "SharpArrowhead", "WeatheredArrowhead"]
+    },
+    "FavoniusWarbow": {
+      "name": "Favonius Warbow", "rarity": 4, "domainKey": "DandelionGladiator",
+      "elite": ["ChaosDevice", "ChaosCircuit", "ChaosCore"],
+      "common": ["WhopperflowerNectar", "ShimmeringNectar", "EnergyNectar"]
+    },
+    "PrototypeAmber": {
+      "name": "Prototype Amber", "rarity": 4, "domainKey": "MistVeiled",
+      "elite": ["MistGrassPollen", "MistGrass", "MistGrassWick"],
+      "common": ["FirmArrowhead", "SharpArrowhead", "WeatheredArrowhead"]
+    }
+  }
+}
