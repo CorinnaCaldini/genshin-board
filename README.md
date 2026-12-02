@@ -2,7 +2,7 @@
 
 Dashboard interattiva MCP App per [Antigravity](https://antigravity.google) dedicata alla gestione dell'account di Genshin Impact: pianificazione materiali con sintesi 3:1, domini del giorno, audit artefatti, storico desideri e simulatore di pull.
 
-Il tutto parte dall'esigenza di avere un assistente IA nella pianificazione per il proprio account, con chat interrogabile a cui descrivere i propri team, le proprie preferenze, noto lo stato attuale dell'account grazie ad Inventory Kamera.. 
+Il tutto parte dall'esigenza di avere un assistente IA nella pianificazione del proprio account, con una chat interrogabile a cui descrivere i propri team, gli obiettivi e le preferenze. Per sfruttare al massimo tutte le funzioni (inventario materiali con sintesi 3:1, audit completo degli artefatti, Strongbox e roster completo) è fortemente raccomandato Inventory Kamera, ma non è obbligatorio: si può iniziare anche solo con l'UID di Enka.Network o con la modalità demo.
 
 [English version below](#english-overview)
 
@@ -13,7 +13,6 @@ Il tutto parte dall'esigenza di avere un assistente IA nella pianificazione per 
 ![Scheda Materiali con coda priorità e sintesi alchemica 3:1](docs/screenshots/02-materials.png)
 
 ![Scheda Personaggi e Team](docs/screenshots/03-characters.png)
-
 
 ![Scheda Desideri con grafico fortuna 5 stelle e probabilità banner](docs/screenshots/04-wishes.png)
 
@@ -31,7 +30,8 @@ Il tutto parte dall'esigenza di avere un assistente IA nella pianificazione per 
 
 - Node.js 18 o superiore
 - Antigravity (per aprire il plugin MCP App e usare le skill)
-- Opzionale: Inventory Kamera (per esportare l'inventario completo in formato `GOOD`) e Paimon.moe (per lo storico pull)
+- **Inventory Kamera (recommended)**: fortemente raccomandato per esportare inventario completo, materiali, artefatti e roster in formato `GOOD` (non obbligatorio per un uso base con Enka UID)
+- **Paimon.moe (opzionale)**: per importare lo storico completo dei desideri
 
 ## Installazione rapida
 
@@ -55,6 +55,7 @@ Apri la cartella `genshin-board` in Antigravity: il plugin in `.agents/plugins/g
    - **Provare l'interfaccia subito**: clicca **Prova con dati demo** (oppure esegui `npm run demo:load`). Puoi rimuovere i dati di prova in qualsiasi momento con **Rimuovi dati demo** o `npm run demo:clear`.
    - **Collegare il tuo account**: clicca **Imposta UID Enka** per sincronizzare i personaggi in vetrina, oppure esporta il tuo inventario con Inventory Kamera dentro `data/good.json` e clicca **Cerca scan Kamera**.
    - **Importare lo storico pull**: salva il backup JSON di Paimon.moe in `data/paimon-moe-local-data.json` e lancia il sync dalla scheda Desideri.
+3. **Usa la chat come assistente**: descrivi in chat i tuoi team, le tue preferenze (es. F2P o personaggi preferiti) o chiedi di impostare la coda priorità e fare un audit artefatti. L'assistente aggiorna automaticamente `profile/plan.json` e la Dashboard.
 
 ## Comandi utili
 
@@ -84,7 +85,7 @@ Genshin Impact e i relativi nomi/marchi appartengono a COGNOSPHERE PTE. LTD. / H
 
 ## English overview
 
-**Genshin Board** is an interactive MCP App dashboard and personal assistant workspace for [Antigravity](https://antigravity.google) designed to manage a Genshin Impact account locally. The dashboard UI and agent skills are currently in **Italian**.
+**Genshin Board** is an interactive MCP App dashboard and conversational AI assistant workspace for [Antigravity](https://antigravity.google), built to plan a Genshin Impact account locally. You can chat directly with the assistant to describe your teams, goals, and preferences while keeping the dashboard synced automatically. **Inventory Kamera (recommended)** is strongly advised to unlock full material 3:1 calculations, complete roster tracking, and artifact/Strongbox audits, though it is not strictly mandatory to get started with an Enka.Network UID or demo mode. The dashboard UI and agent skills are currently in **Italian**.
 
 ### Features
 
