@@ -30,7 +30,7 @@ Il tutto parte dall'esigenza di avere un assistente IA nella pianificazione del 
 
 - Node.js 18 o superiore
 - Antigravity (per aprire il plugin MCP App e usare le skill)
-- **Inventory Kamera (recommended)**: fortemente raccomandato per esportare inventario completo, materiali, artefatti e roster in formato `GOOD` (non obbligatorio per un uso base con Enka UID)
+- **[Inventory Kamera](https://github.com/Andrewthe13th/Inventory_Kamera) (recommended)**: fortemente raccomandato per esportare inventario completo, materiali, artefatti e roster in formato `GOOD` (non obbligatorio per un uso base con Enka UID). Testato e funzionante con la **v1.3.45** (alcune versioni successive potrebbero risultare instabili). Supporta anche **scan parziali**: puoi scansionare solo alcune sezioni (es. solo materiali o solo personaggi) e la dashboard integra i dati automaticamente continuando a funzionare.
 - **Paimon.moe (opzionale)**: per importare lo storico completo dei desideri
 
 ## Installazione rapida
@@ -85,7 +85,7 @@ Genshin Impact e i relativi nomi/marchi appartengono a COGNOSPHERE PTE. LTD. / H
 
 ## English overview
 
-**Genshin Board** is an interactive MCP App dashboard and conversational AI assistant workspace for [Antigravity](https://antigravity.google), built to plan a Genshin Impact account locally. You can chat directly with the assistant to describe your teams, goals, and preferences while keeping the dashboard synced automatically. **Inventory Kamera (recommended)** is strongly advised to unlock full material 3:1 calculations, complete roster tracking, and artifact/Strongbox audits, though it is not strictly mandatory to get started with an Enka.Network UID or demo mode. The dashboard UI and agent skills are currently in **Italian**.
+**Genshin Board** is an interactive MCP App dashboard and conversational AI assistant workspace for [Antigravity](https://antigravity.google), built to plan a Genshin Impact account locally. You can chat directly with the assistant to describe your teams, goals, and preferences while keeping the dashboard synced automatically. **[Inventory Kamera](https://github.com/Andrewthe13th/Inventory_Kamera) (recommended)** is strongly advised to unlock full material 3:1 calculations, complete roster tracking, and artifact/Strongbox audits (tested and working with **v1.3.45**, as some newer releases may be unstable; **partial scans** are also supported and merged automatically), though it is not strictly mandatory to get started with an Enka.Network UID or demo mode. The dashboard UI and agent skills are currently in **Italian**.
 
 ### Features
 
