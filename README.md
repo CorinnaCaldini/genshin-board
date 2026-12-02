@@ -1,26 +1,22 @@
 # Genshin Board
 
-Dashboard interattiva MCP App per [Antigravity](https://antigravity.google) dedicata alla gestione dell'account di Genshin Impact: pianificazione materiali con sintesi 3:1, domini del giorno, audit artefatti, storico desideri Paimon.moe e simulatore di pull.
+Dashboard interattiva MCP App per [Antigravity](https://antigravity.google) dedicata alla gestione dell'account di Genshin Impact: pianificazione materiali con sintesi 3:1, domini del giorno, audit artefatti, storico desideri e simulatore di pull.
+
+Il tutto parte dall'esigenza di avere un assistente IA nella pianificazione per il proprio account, con chat interrogabile a cui descrivere i propri team, le proprie preferenze, noto lo stato attuale dell'account grazie ad Inventory Kamera.. 
 
 [English version below](#english-overview)
 
-## Anteprima (dati demo fittizi)
+## Anteprima della Dashboard
 
-Tutte le schermate sotto usano il profilo dimostrativo incluso in `examples/demo/` (`UID 000000000`).
-
-### 1. Oggi: domini aperti, boss e raccolta open world
 ![Scheda Oggi con domini del giorno e boss](docs/screenshots/01-today.png)
 
-### 2. Materiali e Coda priorità con sintesi 3:1
 ![Scheda Materiali con coda priorità e sintesi alchemica 3:1](docs/screenshots/02-materials.png)
 
-### 3. Personaggi, team e stato build
 ![Scheda Personaggi e Team](docs/screenshots/03-characters.png)
 
-### 4. Desideri, storico Paimon.moe e simulatore pull
+
 ![Scheda Desideri con grafico fortuna 5 stelle e probabilità banner](docs/screenshots/04-wishes.png)
 
-### 5. Artefatti, Strongbox e achievement
 ![Scheda Artefatti con radar upgrade in borsa e Strongbox](docs/screenshots/05-artifacts.png)
 
 ## Cosa include
